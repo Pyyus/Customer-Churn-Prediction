@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 # Importing the dataset
-dataset = pd.read_csv(r"C:\Users\A3MAX SOFTWARE TECH\Desktop\WORK\1. KODI WORK\1. NARESH\2. EVENING BATCH\N_Batch -- 7.00PM -- JUL25\4. APR\16th, 17th, 21st- Ensamble learning\7.XGBOOST\Churn_Modelling.csv")
+dataset = pd.read_csv(r"Churn_Modelling.csv")
 X = dataset.iloc[:, 3:-1].values
 y = dataset.iloc[:, -1].values
 print(X)
@@ -56,17 +56,4 @@ bias
 from sklearn.model_selection import cross_val_score
 accuracies = cross_val_score(estimator = classifier, X = X_train, y = y_train, cv = 5)
 print("Accuracy: {:.2f} %".format(accuracies.mean()*100))
-#print("Standard Deviation: {:.2f} %".format(accuracies.std()*100))
-
-# stratifieed cross validation 
-
-
-
-
-
-
-
-
-
-
-
+print("Standard Deviation: {:.2f} %".format(accuracies.std()*100))
